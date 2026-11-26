@@ -1,0 +1,11 @@
+KJ7 prebuilt kernel layout - sumber: stock HiOS KJ7-H895MNOAk-U-OP-260112V2294 (vendor 260112V2353)
+Kernel 5.10.237-android12-9-00014-gf82f7360927e-ab14119954 (Google GKI android12-5.10, KMI gen 9)
+
+Image.gz            <- boot_1.img stock (header v4)
+dtbo.img            <- dtbo_1.img stock (1 entri; identik dengan firmware 250806)
+dtb/mt6789.dtb      <- DTB dari vendor_boot_1.img (identik dengan firmware 250806)
+ramdisk/            <- 212 .ko + modules.load + modules.load.recovery dari ramdisk vendor_boot_1.img
+vendor_modules/     <- 203 .ko + modules.load dari vendor_dlkm_a_1.img (ext4, vermagic 5.10.237-android12-9-02725-g780a5fea204d-dirty)
+kernel-headers/     <- folder kosong penyiasat TARGET_KERNEL_SOURCE
+
+Modul di ramdisk dan vendor_dlkm (37 nama sama) identik. Menggantikan set lama 250806V2288 (kernel 5.10.226).
